@@ -8,6 +8,9 @@
 </head>
 <body>
 
+  <!-- VINHETA RITUALÍSTICA -->
+  <div class="ritual-vignette"></div>
+
   <!-- RUNAS FLUTUANDO -->
   <div class="runes-layer">
     <span>ᚨ</span>
@@ -21,7 +24,7 @@
   <!-- NEVE -->
   <div id="snow-layer"></div>
 
-  <!-- LUZ DO CURSOR (DESKTOP) -->
+  <!-- LUZ DO CURSOR -->
   <div class="cursor-light"></div>
 
   <!-- BOTÃO FLUTUANTE RUNA -->
@@ -38,7 +41,6 @@
       <a href="#contato">Contato</a>
     </nav>
 
-    <!-- MENU HAMBÚRGUER -->
     <button class="hamburger" id="hamburgerBtn">
       <span></span>
       <span></span>
@@ -164,24 +166,43 @@
     <section id="contato" class="section reveal">
       <div class="section-title">
         <h2 class="runic-title">Contato & Alianças</h2>
-        <p>Fale com a gente para pedidos, dúvidas e parcerias.</p>
+        <p>Forje sua conexão com a NORDIK. Pedidos, dúvidas e parcerias.</p>
       </div>
 
       <div class="contato-grid">
 
-        <div class="contato-card reveal">
+        <div class="contato-card reveal" data-icon="ᛟ">
           <h3>WhatsApp</h3>
-          <p>Atendimento direto.</p>
-          <a href="#" class="btn-primary">Abrir WhatsApp</a>
+          <p>Atendimento direto com o clã NORDIK.</p>
+          <a href="https://wa.me/55SEUNUMERO" class="btn-primary">Abrir WhatsApp</a>
         </div>
 
-        <div class="contato-card reveal">
+        <div class="contato-card reveal" data-icon="ᚱ">
           <h3>Instagram</h3>
-          <p>Acompanhe lançamentos e bastidores.</p>
+          <p>Lançamentos, bastidores e rituais visuais.</p>
           <a href="https://instagram.com/nordikover" class="btn-ghost">@nordikover</a>
         </div>
 
+        <div class="contato-card reveal" data-icon="ᛉ">
+          <h3>Parcerias & Collabs</h3>
+          <p>Influenciadores, lojas e criadores: abrimos portais para alianças.</p>
+          <a href="#form-parceria" class="btn-ghost">Quero colaborar</a>
+        </div>
+
       </div>
+
+      <!-- FORMULÁRIO -->
+      <form id="form-parceria" class="contato-form reveal">
+        <h3>Envie seu sinal</h3>
+        <p>Retornamos em até 24h.</p>
+
+        <input type="text" placeholder="Seu nome" required />
+        <input type="email" placeholder="Seu e-mail" required />
+        <textarea placeholder="Sua mensagem" rows="4" required></textarea>
+
+        <button type="submit" class="btn-primary">Enviar</button>
+      </form>
+
     </section>
 
   </main>

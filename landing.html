@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>NORDIK® – Ritual NDK // 01</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="css/landing.css" />
+</head>
+<body>
+
+  <!-- VINHETA -->
+  <div class="ritual-vignette"></div>
+
+  <!-- RUNAS -->
+  <div class="runes-layer">
+    <span>ᚨ</span>
+    <span>ᚾ</span>
+    <span>ᚱ</span>
+    <span>ᛞ</span>
+    <span>ᛉ</span>
+    <span>ᚲ</span>
+  </div>
+
+  <!-- NEVE -->
+  <div id="snow-layer"></div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo breathing-logo">NORDIK®</div>
+    <nav class="nav" id="mainNav">
+      <a href="#colecao">Coleção</a>
+      <a href="#ritual">Ritual</a>
+      <a href="#beneficios">Por que NDK?</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#cta-final">Entrar no Ritual</a>
+    </nav>
+    <button class="hamburger" id="hamburgerBtn">
+      <span></span>
+      <span></span>
+      <span></span>
+      <div class="hamburger-crack"></div>
+    </button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-media">
+      <video autoplay muted loop playsinline class="hero-video">
+        <source src="videos/nordik-ritual.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-media-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-tag runic-title">COLEÇÃO NDK // 01</p>
+      <h1 class="runic-title hero-title">
+        OVERSIZE<br />
+        FORJADA<br />
+        NO FRIO.
+      </h1>
+      <p class="hero-sub">
+        Malha pesada, caimento ritualístico, presença silenciosa.  
+        A peça que parece ter vindo de outro mundo.
+      </p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="scrollToSection('colecao')">
+          Ver a coleção
+        </button>
+        <button class="btn-ghost" onclick="scrollToSection('ritual')">
+          Ver o ritual
+        </button>
+      </div>
+      <p class="hero-meta">
+        +3.000 overs vendidas · Clientes em todo o Brasil · Produção limitada
+      </p>
+    </div>
+  </section>
+
+  <!-- COLEÇÃO -->
+  <section id="colecao" class="section section-light">
+    <div class="section-title">
+      <h2 class="runic-title">Coleção NDK // 01</h2>
+      <p>Três oversizes essenciais para o seu próprio ritual nórdico.</p>
+    </div>
+
+    <div class="grid-produtos">
+
+      <article class="card-produto destaque">
+        <div class="img-wrapper">
+          <img src="img/oversize-dark-1.jpg" alt="NDK Oversize – Dark Ritual" />
+        </div>
+        <div class="card-info">
+          <h3>NDK Oversize – Dark Ritual</h3>
+          <p class="desc">Malha pesada, tom escuro, presença absoluta. A peça assinatura do ritual.</p>
+          <p class="price">R$ 149,90</p>
+          <p class="sizes">M · G · GG · XG</p>
+          <a href="https://wa.me/55SEUNUMERO" class="btn-primary">Quero essa</a>
+        </div>
+      </article>
+
+      <article class="card-produto">
+        <div class="img-wrapper">
+          <img src="img/oversize-earth-1.jpg" alt="NDK Oversize – Terra Nórdica" />
+        </div>
+        <div class="card-info">
+          <h3>NDK Oversize – Terra Nórdica</h3>
+          <p class="desc">Tom frio e terroso, como solo congelado. Peso na medida certa.</p>
+          <p class="price">R$ 149,90</p>
+          <p class="sizes">M · G · GG · XG</p>
+          <a href="https://wa.me/55SEUNUMERO" class="btn-ghost">Chamar no Whats</a>
+        </div>
+      </article>
+
+      <article class="card-produto">
+        <div class="img-wrapper">
+          <img src="img/oversize-mystic-1.jpg" alt="NDK Oversize – Mystic Fog" />
+        </div>
+        <div class="card-info">
+          <h3>NDK Oversize – Mystic Fog</h3>
+          <p class="desc">Lavagem desbotada, vibe neblina ritual. Minimalismo com textura.</p>
+          <p class="price">R$ 149,90</p>
+          <p class="sizes">M · G · GG · XG</p>
+          <a href="https://wa.me/55SEUNUMERO" class="btn-ghost">Chamar no Whats</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- RITUAL -->
+  <section id="ritual" class="section section-parallax">
+    <div class="parallax" style="background-image: url('img/parallax-hero.jpg');"></div>
+
+    <div class="section-title narrow">
+      <h2 class="runic-title">O Ritual</h2>
+      <p>
+        Roupa não é só tecido.  
+        É armadura. É silêncio. É presença.  
+        A NORDIK nasce do frio, da neblina e da ideia de que uma oversize pode ser um portal.
+      </p>
+    </div>
+
+    <div class="video-portal">
+      <video autoplay muted loop playsinline>
+        <source src="videos/nordik-ritual.mp4" type="video/mp4" />
+      </video>
+    </div>
+  </section>
+
+  <!-- BENEFÍCIOS -->
+  <section id="beneficios" class="section section-light">
+    <div class="section-title">
+      <h2 class="runic-title">Por que NDK?</h2>
+      <p>Não é só mais uma oversize. É uma peça de ritual diário.</p>
+    </div>
+
+    <div class="beneficios-grid">
+      <div class="beneficio-card">
+        <h3>Malha pesada</h3>
+        <p>Gramatura pensada para cair pesado, sem perder conforto.</p>
+      </div>
+      <div class="beneficio-card">
+        <h3>Caimento ritualístico</h3>
+        <p>Oversize na medida certa: presença sem parecer fantasia.</p>
+      </div>
+      <div class="beneficio-card">
+        <h3>Paleta fria</h3>
+        <p>Brancos gelados, cinzas nórdicos, tons de inverno eterno.</p>
+      </div>
+      <div class="beneficio-card">
+        <h3>Minimalismo agressivo</h3>
+        <p>Sem estampa gritando. Quem sabe, sabe.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section id="depoimentos" class="section section-muted">
+    <div class="section-title">
+      <h2 class="runic-title">Depoimentos</h2>
+      <p>Quem entrou no ritual, não voltou igual.</p>
+    </div>
+
+    <div class="depoimentos-grid">
+      <div class="depo-card">
+        <p class="quote">“A melhor oversize que já usei. Peso perfeito, caimento absurdo.”</p>
+        <p class="author">— Lucas, Curitiba</p>
+      </div>
+      <div class="depo-card">
+        <p class="quote">“Parece roupa de outro mundo. Minimalista, mas chama atenção.”</p>
+        <p class="author">— Ana, São Paulo</p>
+      </div>
+      <div class="depo-card">
+        <p class="quote">“Usei num rolê e todo mundo perguntou de onde era.”</p>
+        <p class="author">— Thiago, Joinville</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section id="cta-final" class="section section-dark">
+    <div class="section-title">
+      <h2 class="runic-title">Entrar no Ritual</h2>
+      <p>Produção limitada. Quando acaba, acabou.</p>
+    </div>
+
+    <div class="cta-final-content">
+      <p class="cta-text">
+        Se você sente que essa oversize é sua, não espera o inverno passar.
+      </p>
+      <a href="https://wa.me/55SEUNUMERO" class="btn-primary btn-cta">
+        Chamar no WhatsApp
+      </a>
+      <p class="cta-meta">
+        Frete para todo Brasil · Troca garantida · Atendimento direto com o clã NORDIK
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>NORDIK® – Ritual NDK // 01</p>
+    <p>Joinville · Santa Catarina · Brasil</p>
+  </footer>
+
+  <script src="js/landing.js"></script>
+</body>
+</html>
